@@ -14,3 +14,8 @@ The template `demo-org/sg-nocode-e2e` has one revision per branch.
 | `nested-complex` | map(object), list(object), tuple, set(object)                 |
 | `fallbacks`      | any, legacy quoted types, bare keywords, unparseable defaults |
 | `mixed`          | realistic slice mixing all of the above, sensitive var        |
+| `failing-review` | valid Terraform that the generator maps to broken schemas     |
+
+The `failing-review` branch is not a category. It holds the reproduction cases
+for the code review of `feat/add-complex-field-support`. See `review.md` on that
+branch.
