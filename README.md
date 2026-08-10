@@ -1,4 +1,4 @@
-# sg-nocode-e2e
+# sg-nocode-e2e (demo-org)
 
 E2E test target for the StackGuardian no-code schema generation
 (variables-to-jsonschema-lambda, structured complexFields mode).
